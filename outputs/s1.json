@@ -1,0 +1,15 @@
+{
+  "job_title": "Python Developer",
+  "company": "TechNova",
+  "location": "Islamabad",
+  "employment_type": "Full-time",
+  "salary_min": 150000,
+  "salary_max": 200000,
+  "currency": "PKR",
+  "skills": [
+    "Python",
+    "Flask",
+    "SQL"
+  ],
+  "contact_email": "hr@technova.pk"
+}

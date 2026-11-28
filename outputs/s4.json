@@ -1,0 +1,15 @@
+{
+  "job_title": "Senior Backend Engineer",
+  "company": null,
+  "location": "Karachi",
+  "employment_type": "Full-time",
+  "salary_min": 2000,
+  "salary_max": 3000,
+  "currency": "USD",
+  "skills": [
+    "Node.js",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "contact_email": null
+}

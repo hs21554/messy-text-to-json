@@ -1,0 +1,14 @@
+{
+  "job_title": "Data Analyst",
+  "company": null,
+  "location": "Lahore",
+  "employment_type": null,
+  "salary_min": 120000,
+  "salary_max": 120000,
+  "currency": "PKR",
+  "skills": [
+    "Excel",
+    "Power BI"
+  ],
+  "contact_email": null
+}

@@ -1,0 +1,14 @@
+{
+  "job_title": "Intern",
+  "company": "DataWorks",
+  "location": "Remote",
+  "employment_type": "Internship",
+  "salary_min": null,
+  "salary_max": null,
+  "currency": null,
+  "skills": [
+    "Excel",
+    "Power BI"
+  ],
+  "contact_email": "jobs@dataworks.com"
+}
